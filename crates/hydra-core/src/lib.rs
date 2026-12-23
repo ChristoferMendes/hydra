@@ -27,6 +27,7 @@ pub mod collection_order;
 pub mod config;
 pub mod debrid;
 pub mod decky;
+pub mod desktop_overlay;
 pub mod dominant_color;
 pub mod download_directories;
 pub mod download_sources;
