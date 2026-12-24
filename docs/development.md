@@ -97,6 +97,9 @@ The panel plots recent frame times and overlay draws per second.
 If the game cannot draw the overlay, Hydra uses its regular notification path.
 The browser cannot access the game's local rendering surface.
 
+The [desktop overlay plan](desktop-overlay.md) covers the proposed interactive
+Hydra window and how it differs from this diagnostic panel.
+
 The in-game overlay is three libraries of its own: the hook DLL
 (`hydra-overlay-hook`, Windows: DirectX 9 to 12 and OpenGL), the Vulkan layer
 (`hydra-overlay-vulkan`, Windows and Linux) and the preloaded OpenGL library
